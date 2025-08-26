@@ -1,0 +1,10 @@
+variable "aws_region" { default = "us-east-1" }
+variable "vpc_name" { default = "app-vpc" }
+variable "vpc_cidr" { default = "10.0.0.0/16" }
+variable "azs" { type = list(string) }
+variable "public_subnets" { type = list(string) }
+variable "private_subnets" { type = list(string) }
+variable "ami_id" { description = "AMI ID for EC2 instances" }
+variable "instance_type" { default = "t3.micro" }
+variable "s3_bucket_name" { default = "app-static-assets" }
+variable "environment" { default = "staging" }
